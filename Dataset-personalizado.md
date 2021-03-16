@@ -46,5 +46,4 @@ Clique no botão **Create RectBox** e faça a demarcação do objeto. Em seguida
 
 ![](https://img-a.udemycdn.com/redactor/raw/2020-10-14_14-40-40-ee3636ebf9c0c740bca77fcebcb581bb.jpg?bwZ1Xh1Hl1nhE8w8M2mM93Roj8OUGvAtbp0gOh6-3HsgY8xeb66Ifq3EazQgpJ1iWpwInRrHEBxofmDTAi7lPXC7ve3kwlE4V3JMKSJwAGaMzaMlVz3ApoSEybnme4RBHZV4S67fwGjwXWOqvXZC9i1vsGazng3hOUNMtOHrwltPCSXm)
 
-
 Créditos da imagem: IA EXpert
