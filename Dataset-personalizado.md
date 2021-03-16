@@ -19,15 +19,10 @@ make qt5py3
 ```
 
 ### Passo 4 - Executando a ferramenta
-Abra a ferramenta e selecione a pasta e o arquivo com as classes 
-```
-python3 labelImg.py
-```
-
-ou chamando a ferramenta juntamente com a pasta e o arquivo que contém as classes a serem anotadas.
+Abra a ferramenta juntamente com a pasta e o arquivo que contém as classes a serem anotadas.
 
 ```
-python3 labelImg.py [pasta com as imagens] [classes.txt]
+python3 labelImg.py [pasta com as imagens] [arquivo_classes.txt]
 ```
 
 #### Exemplo de uso ferramenta
