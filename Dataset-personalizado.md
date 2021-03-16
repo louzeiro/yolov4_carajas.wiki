@@ -7,19 +7,26 @@ De posse das imagens a serem utilizadas será feita a anotação das classes com
 $ git clone https://github.com/tzutalin/labelImg.git
 
 ### Passo 2 - Acesse o diretório da ferramenta
-$ cd labelImg/
+$ cd labelImg-master/
 
 ### Passo 3 - Instale as bibliotecas 
-sudo apt-get install pyqt5-dev-tools
-sudo pip3 install -r requirements/requirements-linux-python3.txt
-make qt5py3
+$ sudo apt-get install pyqt5-dev-tools 
 
-### Executando a ferramenta
-python3 labelImg.py
+$ sudo pip3 install -r requirements/requirements-linux-python3.txt 
+
+$ make qt5py3
+
+### Passo 4 - Executando a ferramenta
+$ python3 labelImg.py
+
+ou chamando a ferramenta juntamente com a pasta e o arquivo que contém as classes a serem anotadas.
+
 python3 labelImg.py [pasta com as imagens] [classes.txt]
 
-### Exemplo de uso ferramenta
+#### Exemplo de uso ferramenta
+python3 labelImg.py ../framesGerados  ../classes.txt
 
+Observação: a pasta **framesGerados** e o arquivo **classes.txt** estão em um diretório acima do labelImg-master/
 
 
 
