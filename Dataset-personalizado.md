@@ -1,0 +1,1 @@
+Tutorial para a confecção de um conjunto de dados personalizado com YOLOv4.
