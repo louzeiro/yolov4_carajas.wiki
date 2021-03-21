@@ -1,7 +1,7 @@
 ## Tutorial para a anotação do conjunto de dados personalizado.
 
 
-De posse do conjunto de imagens que serão utilizadas, será feita a anotação das classes com a ferramenta **LabelImg**. Conforme os passos a seguir:
+De posse do conjunto de imagens que serão utilizadas, será feita a anotação das classes com a ferramenta **LabelImg**. Em um terminal siga os passos a seguir:
 
 ### Passo 1 - Clone o repositório 
 ```
