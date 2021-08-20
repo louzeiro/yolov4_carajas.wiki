@@ -39,7 +39,7 @@ while success:
 
 ## Movendo os frames para uma pasta
 ```
-%mkdir framesGerados
+!mkdir framesGerados
 
-mv *.jpg framesGerados
+!mv *.jpg framesGerados
 ```
