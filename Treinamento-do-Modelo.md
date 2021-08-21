@@ -31,8 +31,8 @@ drive.mount('/content/gdrive')
 ## Acessando os arquivos através do link
 ### Descompactando o conjunto de treino e teste
 ```
-os.system('unzip /yolo/obj.zip -d /content/darknet/data')
-os.system('unzip /yolo/valid.zip -d /content/darknet/data/')
+os.system('unzip /content/yolo/obj.zip -d /content/darknet/data')
+os.system('unzip /content/yolo/valid.zip -d /content/darknet/data/')
 ```
 ### Criando uma pasta no drive para salvar os pesos do treinamento
 os.system('mkdir /yolo/backup')
